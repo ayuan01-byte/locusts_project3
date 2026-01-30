@@ -74,7 +74,7 @@ function moveLocust(locust) {
   locust.x -= random(2, 8);
   
   if (locust.direction === 'left') {
-    locust.y -= random(-4, 0);
+    locust.y -= random(-4, 0); // 4 pixels × 60 frames = 240 pixels down
   } else {
     locust.y -= random(0, 4);
   }
